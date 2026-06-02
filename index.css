@@ -1,0 +1,33 @@
+body {
+  height: 200vh;
+}
+
+h3 {
+  background-color: red;
+  display: inline;
+  width: 500px;
+  height: 100px;
+}
+
+.parent {
+  width: 400px;
+  height: 400px;
+  background-color: yellow;
+}
+
+.child {
+  width: 100px;
+  height: 100px;
+  background-color: blue;
+  position: sticky;
+  top: 0;
+  left: 100px;
+}
+
+.child::after {
+  content: "";
+  display: block;
+  width: 20px;
+  height: 20px;
+  background-color: purple;
+}
